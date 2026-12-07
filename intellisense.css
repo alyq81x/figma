@@ -3,10 +3,7 @@
 
 @font-face {
     font-family: "Plus Jakarta Sans";
-    src: url("PlusJakartaSans-VariableFont_wght.ttf") format("truetype");
-    font-weight: 200 800;
-    font-style: normal;
-    font-display: swap;
+    src: url("PlusJakartaSans-VariableFont_wght.ttf");
 }
 
 body {
